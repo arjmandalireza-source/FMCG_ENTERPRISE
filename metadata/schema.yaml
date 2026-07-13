@@ -1,0 +1,29 @@
+project:
+  name: Enterprise FMCG
+  version: 1.0
+
+database:
+  engine: sqlite
+
+modules:
+
+  - master_data
+  - sales
+  - crm
+  - distribution
+  - warehouse
+  - inventory
+  - procurement
+  - production
+  - finance
+  - hr
+  - fleet
+  - gps
+  - trade_marketing
+  - retail_execution
+  - quality
+  - planning
+  - forecasting
+  - security
+  - workflow
+  - ai

@@ -1,0 +1,81 @@
+modules:
+
+  master_data:
+    dimensions: 25
+    facts: 0
+
+  sales:
+    dimensions: 18
+    facts: 22
+
+  crm:
+    dimensions: 12
+    facts: 18
+
+  distribution:
+    dimensions: 15
+    facts: 20
+
+  warehouse:
+    dimensions: 12
+    facts: 18
+
+  inventory:
+    dimensions: 8
+    facts: 15
+
+  procurement:
+    dimensions: 10
+    facts: 18
+
+  production:
+    dimensions: 15
+    facts: 25
+
+  finance:
+    dimensions: 18
+    facts: 25
+
+  hr:
+    dimensions: 12
+    facts: 18
+
+  fleet:
+    dimensions: 12
+    facts: 18
+
+  gps:
+    dimensions: 6
+    facts: 12
+
+  trade_marketing:
+    dimensions: 10
+    facts: 20
+
+  retail_execution:
+    dimensions: 10
+    facts: 20
+
+  quality:
+    dimensions: 8
+    facts: 12
+
+  planning:
+    dimensions: 8
+    facts: 12
+
+  forecasting:
+    dimensions: 8
+    facts: 12
+
+  security:
+    dimensions: 8
+    facts: 12
+
+  workflow:
+    dimensions: 8
+    facts: 15
+
+  ai:
+    dimensions: 10
+    facts: 15

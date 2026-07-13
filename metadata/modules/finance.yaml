@@ -1,0 +1,79 @@
+module: finance
+version: 1.0
+
+entities:
+
+  gl_account:
+    type: dimension
+
+  account_receivable:
+    type: fact
+
+  account_payable:
+    type: fact
+
+  journal:
+    type: fact
+
+  journal_line:
+    type: fact
+
+  bank:
+    type: dimension
+
+  bank_account:
+    type: dimension
+
+  cash_box:
+    type: dimension
+
+  cash_transaction:
+    type: fact
+
+  cheque:
+    type: fact
+
+  payment:
+    type: fact
+
+  receipt:
+    type: fact
+
+  tax:
+    type: dimension
+
+  tax_transaction:
+    type: fact
+
+  currency:
+    type: dimension
+
+  exchange_rate:
+    type: fact
+
+  fixed_asset:
+    type: dimension
+
+  depreciation:
+    type: fact
+
+  cost_center:
+    type: dimension
+
+  profit_center:
+    type: dimension
+
+  budget:
+    type: fact
+
+  budget_line:
+    type: fact
+
+  financial_period:
+    type: dimension
+
+  financial_close:
+    type: fact
+
+  financial_kpi:
+    type: fact

@@ -1,0 +1,79 @@
+module: sales
+version: 1.0
+
+entities:
+
+  quotation:
+    type: fact
+
+  quotation_item:
+    type: fact
+
+  sales_order:
+    type: fact
+
+  sales_order_item:
+    type: fact
+
+  invoice:
+    type: fact
+
+  invoice_item:
+    type: fact
+
+  return:
+    type: fact
+
+  return_item:
+    type: fact
+
+  payment:
+    type: fact
+
+  payment_item:
+    type: fact
+
+  sales_target:
+    type: fact
+
+  sales_commission:
+    type: fact
+
+  sales_discount:
+    type: fact
+
+  sales_bonus:
+    type: fact
+
+  visit_plan:
+    type: fact
+
+  visit:
+    type: fact
+
+  visit_result:
+    type: fact
+
+  promotion:
+    type: fact
+
+  promotion_item:
+    type: fact
+
+  price_list:
+    type: dimension
+
+  price_list_item:
+    type: fact
+
+  sales_calendar:
+    type: dimension
+
+  sales_campaign:
+    type: fact
+
+  sales_forecast:
+    type: fact
+
+  sales_budget:
+    type: fact

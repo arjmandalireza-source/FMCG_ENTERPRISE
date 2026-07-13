@@ -1,0 +1,76 @@
+module: master_data
+version: 1.0
+
+entities:
+
+  company:
+    type: dimension
+
+  business_unit:
+    type: dimension
+
+  region:
+    type: dimension
+
+  province:
+    type: dimension
+
+  city:
+    type: dimension
+
+  territory:
+    type: dimension
+
+  zone:
+    type: dimension
+
+  warehouse:
+    type: dimension
+
+  warehouse_location:
+    type: dimension
+
+  route:
+    type: dimension
+
+  customer:
+    type: dimension
+
+  customer_group:
+    type: dimension
+
+  customer_channel:
+    type: dimension
+
+  customer_segment:
+    type: dimension
+
+  supplier:
+    type: dimension
+
+  supplier_group:
+    type: dimension
+
+  product:
+    type: dimension
+
+  product_brand:
+    type: dimension
+
+  product_category:
+    type: dimension
+
+  product_group:
+    type: dimension
+
+  product_family:
+    type: dimension
+
+  product_uom:
+    type: dimension
+
+  currency:
+    type: dimension
+
+  tax:
+    type: dimension

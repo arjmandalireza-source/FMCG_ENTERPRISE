@@ -1,0 +1,16 @@
+dimension_prefix: dim_
+fact_prefix: fact_
+
+dimension_suffixes:
+  - master
+  - type
+  - group
+  - category
+  - status
+
+fact_suffixes:
+  - history
+  - detail
+  - summary
+  - audit
+  - log

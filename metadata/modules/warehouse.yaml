@@ -1,0 +1,85 @@
+module: warehouse
+version: 1.0
+
+entities:
+
+  warehouse:
+    type: dimension
+
+  warehouse_zone:
+    type: dimension
+
+  warehouse_location:
+    type: dimension
+
+  warehouse_bin:
+    type: dimension
+
+  inventory:
+    type: fact
+
+  inventory_snapshot:
+    type: fact
+
+  inventory_transaction:
+    type: fact
+
+  stock:
+    type: fact
+
+  stock_balance:
+    type: fact
+
+  stock_reservation:
+    type: fact
+
+  stock_adjustment:
+    type: fact
+
+  stock_transfer:
+    type: fact
+
+  stock_transfer_item:
+    type: fact
+
+  picking:
+    type: fact
+
+  picking_item:
+    type: fact
+
+  packing:
+    type: fact
+
+  packing_item:
+    type: fact
+
+  receiving:
+    type: fact
+
+  receiving_item:
+    type: fact
+
+  putaway:
+    type: fact
+
+  replenishment:
+    type: fact
+
+  cycle_count:
+    type: fact
+
+  inventory_count:
+    type: fact
+
+  lot:
+    type: dimension
+
+  serial_number:
+    type: dimension
+
+  expiry_control:
+    type: fact
+
+  warehouse_kpi:
+    type: fact

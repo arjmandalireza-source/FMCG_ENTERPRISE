@@ -1,0 +1,79 @@
+module: distribution
+version: 1.0
+
+entities:
+
+  route:
+    type: dimension
+
+  route_plan:
+    type: fact
+
+  route_execution:
+    type: fact
+
+  delivery:
+    type: fact
+
+  delivery_item:
+    type: fact
+
+  shipment:
+    type: fact
+
+  shipment_item:
+    type: fact
+
+  loading:
+    type: fact
+
+  unloading:
+    type: fact
+
+  driver:
+    type: dimension
+
+  vehicle:
+    type: dimension
+
+  vehicle_type:
+    type: dimension
+
+  vehicle_capacity:
+    type: fact
+
+  fuel_transaction:
+    type: fact
+
+  maintenance:
+    type: fact
+
+  gps_trip:
+    type: fact
+
+  route_cost:
+    type: fact
+
+  route_kpi:
+    type: fact
+
+  proof_of_delivery:
+    type: fact
+
+  customer_sequence:
+    type: fact
+
+  dispatch:
+    type: fact
+
+  dispatch_item:
+    type: fact
+
+  trip:
+    type: fact
+
+  trip_stop:
+    type: fact
+
+  transport_company:
+    type: dimension

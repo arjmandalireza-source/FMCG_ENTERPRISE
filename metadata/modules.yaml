@@ -1,0 +1,33 @@
+modules:
+
+  sales:
+    dimensions:
+      - customer
+      - product
+      - salesman
+      - channel
+      - territory
+
+    facts:
+      - sales
+      - visit
+      - order
+      - payment
+      - returns
+
+  warehouse:
+    dimensions:
+      - warehouse
+      - location
+
+    facts:
+      - inventory
+      - transfer
+
+  finance:
+    dimensions:
+      - account
+
+    facts:
+      - invoice
+      - receipt

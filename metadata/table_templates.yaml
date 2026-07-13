@@ -1,0 +1,32 @@
+templates:
+
+  dimension:
+    prefix: dim_
+
+    fields:
+
+      - id: INTEGER PRIMARY KEY
+
+      - code: TEXT
+
+      - name: TEXT
+
+      - status: TEXT
+
+      - created_at: TEXT
+
+      - updated_at: TEXT
+
+  fact:
+
+    prefix: fact_
+
+    fields:
+
+      - id: INTEGER PRIMARY KEY
+
+      - transaction_date: TEXT
+
+      - created_at: TEXT
+
+      - updated_at: TEXT

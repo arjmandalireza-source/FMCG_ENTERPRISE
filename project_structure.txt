@@ -1,0 +1,19 @@
+Folder PATH listing for volume Local Disk
+Volume serial number is 7CC9-0E98
+E:\FMCG_ENTERPRISE
+¦   project_structure.txt
+¦   
++---builder
+¦   ¦   database_builder.py
+¦   ¦   main.py
+¦   ¦   requirements.txt
+¦   ¦   
+¦   +---builders
++---dashboards
++---data
++---database
+¦       enterprise.db
+¦       
++---logs
++---metadata
++---reports

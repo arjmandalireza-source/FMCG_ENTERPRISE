@@ -1,0 +1,93 @@
+project:
+  name: Enterprise FMCG Platform
+  version: 2.0
+
+principles:
+  - metadata_first
+  - generator_first
+  - domain_driven_design
+  - event_driven
+  - api_first
+  - cloud_ready
+  - ai_ready
+  - analytics_ready
+
+modules:
+
+  master_data:
+    owner: Enterprise Data
+
+  crm:
+    owner: Sales
+
+  sales:
+    owner: Sales
+
+  presales:
+    owner: Sales
+
+  van_sales:
+    owner: Distribution
+
+  route_accounting:
+    owner: Distribution
+
+  merchandising:
+    owner: Trade Marketing
+
+  distribution:
+    owner: Logistics
+
+  warehouse:
+    owner: Warehouse
+
+  inventory:
+    owner: Warehouse
+
+  procurement:
+    owner: Procurement
+
+  production:
+    owner: Manufacturing
+
+  quality:
+    owner: QA
+
+  finance:
+    owner: Finance
+
+  treasury:
+    owner: Finance
+
+  hr:
+    owner: HR
+
+  fleet:
+    owner: Fleet
+
+  gps:
+    owner: Fleet
+
+  planning:
+    owner: Planning
+
+  forecasting:
+    owner: Planning
+
+  retail_execution:
+    owner: Sales
+
+  trade_marketing:
+    owner: Marketing
+
+  business_intelligence:
+    owner: BI
+
+  ai:
+    owner: AI
+
+  security:
+    owner: Security
+
+  workflow:
+    owner: BPM

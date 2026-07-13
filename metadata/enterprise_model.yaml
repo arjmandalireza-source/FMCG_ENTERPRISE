@@ -1,0 +1,131 @@
+project:
+  name: Enterprise FMCG Platform
+  version: 1.0.0
+
+database:
+  default: sqlite
+  supported:
+    - sqlite
+    - sqlserver
+    - postgresql
+    - duckdb
+
+generator:
+  orm: sqlalchemy
+  api: fastapi
+  dashboard: streamlit
+  faker: true
+  ai: true
+  audit: true
+  history: true
+  indexes: true
+  triggers: true
+  views: true
+
+domains:
+
+  master_data:
+    entities:
+      - company
+      - business_unit
+      - region
+      - province
+      - city
+      - territory
+      - zone
+      - route
+      - warehouse
+      - supplier
+      - customer
+      - customer_group
+      - customer_channel
+      - customer_segment
+      - product
+      - product_brand
+      - product_category
+      - product_group
+      - product_price
+      - product_cost
+
+  sales:
+    entities:
+      - sales_order
+      - sales_order_item
+      - invoice
+      - invoice_item
+      - payment
+      - payment_detail
+      - return
+      - return_item
+      - visit
+      - promotion
+      - target
+      - commission
+
+  distribution:
+    entities:
+      - delivery
+      - delivery_item
+      - vehicle
+      - driver
+      - shipment
+      - loading
+      - unloading
+      - gps_track
+
+  inventory:
+    entities:
+      - inventory
+      - stock
+      - transfer
+      - adjustment
+      - cycle_count
+
+  procurement:
+    entities:
+      - purchase_order
+      - purchase_order_item
+      - goods_receipt
+      - supplier_invoice
+
+  finance:
+    entities:
+      - gl_account
+      - journal
+      - journal_item
+      - account_receivable
+      - account_payable
+      - bank
+      - cash
+      - cheque
+      - asset
+
+  hr:
+    entities:
+      - employee
+      - department
+      - payroll
+      - attendance
+      - leave
+      - overtime
+      - training
+      - performance
+
+  production:
+    entities:
+      - plant
+      - work_center
+      - production_order
+      - production_result
+      - quality_control
+      - waste
+
+  ai:
+    entities:
+      - conversation
+      - embedding
+      - vector_index
+      - prompt
+      - recommendation
+      - forecast
+      - insight

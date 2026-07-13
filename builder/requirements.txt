@@ -1,0 +1,10 @@
+pandas
+numpy
+faker
+openpyxl
+sqlalchemy
+streamlit
+plotly
+duckdb
+pyarrow
+networkx
